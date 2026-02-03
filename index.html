@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOIKOT AI STUDIO - প্রিমিয়াম AI ভিডিও সেবা</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0a0e29',
+                        secondary: '#0f1538',
+                        accent: '#1a237e',
+                        electric: '#00e5ff',
+                        neon: '#2979ff',
+                    },
+                    fontFamily: {
+                        'bengali': ['Hind Siliguri', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        
+        @keyframes fadeDown {
+            0% { transform: translateY(-100%); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes fadeUp {
+            0% { transform: translateY(50px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        
+        @keyframes logoGlow {
+            0% { text-shadow: 0 0 5px #00e5ff; }
+            100% { text-shadow: 0 0 15px #00e5ff, 0 0 20px #2979ff; }
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        .animate-fadeDown {
+            animation: fadeDown 1s ease;
+        }
+        
+        .animate-fadeUp {
+            animation: fadeUp 1s ease;
+        }
+        
+        .animate-logoGlow {
+            animation: logoGlow 2s infinite alternate;
+        }
+        
+        .animate-pulse-whatsapp {
+            animation: pulse 2s infinite;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #fff, #00e5ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-primary via-secondary to-accent text-white overflow-x-hidden">
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/+8801627155852?text=Hello%20SOIKOT%20AI%20STUDIO,%20I%20am%20interested%20in%20your%20AI%20video%20services" 
+       target="_blank" 
+       class="fixed bottom-6 right-6 md:bottom-8 md:right-8 w-14 h-14 md:w-16 md:h-16 bg-[#25D366] rounded-full flex items-center justify-center text-3xl md:text-4xl text-white shadow-lg hover:scale-110 transition-transform duration-300 z-50 animate-pulse-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-40 bg-primary/95 backdrop-blur-lg border-b border-neon/20 animate-fadeDown">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="text-3xl text-electric animate-logoGlow">⚡🚾</div>
+                    <div class="text-xl md:text-2xl font-bold gradient-text tracking-wide">SOIKOT AI STUDIO</div>
+                </a>
+                
+                <button class="md:hidden text-2xl text-electric" id="mobileMenuBtn" 
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav class="hidden md:block">
+                    <ul class="flex gap-8">
+                        <li><a href="#home" class="hover:text-electric transition-colors duration-300 relative group">
+                            হোম
+                            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric group-hover:w-full transition-all duration-300"></span>
+                        </a></li>
+                        <li><a href="#services" class="hover:text-electric transition-colors duration-300 relative group">
+                            সেবাসমূহ
+                            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric group-hover:w-full transition-all duration-300"></span>
+                        </a></li>
+                        <li><a href="#demo" class="hover:text-electric transition-colors duration-300 relative group">
+                            ডেমো
+                            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric group-hover:w-full transition-all duration-300"></span>
+                        </a></li>
+                        <li><a href="#stats" class="hover:text-electric transition-colors duration-300 relative group">
+                            আমাদের অর্জন
+                            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric group-hover:w-full transition-all duration-300"></span>
+                        </a></li>
+                        <li><a href="#contact" class="hover:text-electric transition-colors duration-300 relative group">
+                            অর্ডার করুন
+                            <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-electric group-hover:w-full transition-all duration-300"></span>
+                        </a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <nav id="mobileMenu" class="hidden md:hidden pb-4">
+                <ul class="flex flex-col gap-4">
+                    <li><a href="#home" class="block hover:text-electric transition-colors">হোম</a></li>
+                    <li><a href="#services" class="block hover:text-electric transition-colors">সেবাসমূহ</a></li>
+                    <li><a href="#demo" class="block hover:text-electric transition-colors">ডেমো</a></li>
+                    <li><a href="#stats" class="block hover:text-electric transition-colors">আমাদের অর্জন</a></li>
+                    <li><a href="#contact" class="block hover:text-electric transition-colors">অর্ডার করুন</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 md:pt-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" 
+             style="background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80');">
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-6 lg:px-8 relative z-10">
+            <div class="max-w-4xl animate-fadeUp">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 gradient-text">
+                    মানসম্মত সেবার নির্ভরযোগ্য নাম<br>SOIKOT AI STUDIO
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl">
+                    আমরা AI দিয়ে তৈরি করি প্রিমিয়াম ভিডিও, বিজ্ঞাপন ও ক্রিয়েটিভ কনটেন্ট – আপনার ব্র্যান্ডকে নিয়ে যাই পরবর্তী লেভেলে
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-r from-accent to-neon text-white rounded-full font-semibold text-lg shadow-lg shadow-electric/50 hover:-translate-y-1 hover:shadow-xl hover:shadow-electric/60 transition-all duration-300">
+                        <i class="fas fa-shopping-cart"></i>
+                        এখনই অর্ডার করুন
+                    </a>
+                    <a href="#demo" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent border-2 border-electric text-electric rounded-full font-semibold text-lg hover:bg-electric/10 hover:-translate-y-1 transition-all duration-300">
+                        <i class="fas fa-play-circle"></i>
+                        ডেমো দেখুন
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-24">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 relative">
+                আমাদের সেবাসমূহ
+                <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-electric rounded-full"></span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Product Advertisement Video</h3>
+                    <p class="text-gray-400">আপনার প্রোডাক্টের জন্য আকর্ষণীয় AI বিজ্ঞাপন ভিডিও তৈরি করা হয়</p>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Promo & Commercial Video</h3>
+                    <p class="text-gray-400">ব্র্যান্ড প্রমোশন ও কমার্শিয়াল ভিডিও AI টেকনোলজি দিয়ে তৈরি</p>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Facebook / YouTube Video Ads</h3>
+                    <p class="text-gray-400">ফেসবুক ও ইউটিউবের জন্য উচ্চ কনভার্সন রেটের AI বিজ্ঞাপন</p>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Reels & Short Video</h3>
+                    <p class="text-gray-400">সোশ্যাল মিডিয়ার জন্য engaging AI রিলস ও শর্ট ভিডিও</p>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Voice + Lip Sync Video</h3>
+                    <p class="text-gray-400">প্রফেশনাল AI ভয়েস ও লিপ সিঙ্ক সহ ভিডিও তৈরি</p>
+                </div>
+                
+                <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-8 text-center border border-neon/10 hover:border-electric hover:-translate-y-4 hover:shadow-lg hover:shadow-electric/30 transition-all duration-300">
+                    <div class="text-5xl text-electric mb-6">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">AI Business Promotional Video</h3>
+                    <p class="text-gray-400">আপনার ব্যবসার প্রফেশনাল প্রমোশন ভিডিও AI দিয়ে তৈরি</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Demo Section with Videos -->
+    <section id="demo" class="py-20 md:py-24 bg-black/20">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 relative">
+                আমাদের কাজের ডেমো
+                <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-electric rounded-full"></span>
+            </h2>
+            <p class="text-center text-gray-300 text-lg mb-12 max-w-2xl mx-auto">
+                আমাদের AI টেকনোলজি দিয়ে তৈরি কিছু প্রিমিয়াম ভিডিও দেখুন
+            </p>
+            
+            <!-- First 4 Videos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="initialVideos">
+
+    <!-- Video 1 - Betting Site -->
+    <div 
+        onclick="openVideoModal(
+            'https://res.cloudinary.com/dg1s1xake/video/upload/v1769947068/Betting_Ai_hbnc1j.mp4',
+            'Betting Site AI Video',
+            'AI Gaming Platform Promo'
+        )"
+        class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 
+        hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 
+        shadow-lg hover:shadow-electric/40"
+    >
+
+        <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+            <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769831864/Betting_Site_Ai_video_lnoffk.mp4" type="video/mp4">
+            </video>
+
+            <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center 
+                transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                    <i class="fas fa-play text-2xl text-primary"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-4">
+            <h3 class="font-semibold text-white mb-1">Betting Site AI Video</h3>
+            <p class="text-sm text-gray-400">Gaming Platform Promo</p>
+        </div>
+
+    </div>
+
+
+                
+                <!-- Video 2 - Bookman Students Care -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769835271/Bookman_Students_Care_Ai_Video_jybccs.mp4', 'Bookman Students Care', 'Educational Service Promo')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769835271/Bookman_Students_Care_Ai_Video_jybccs.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Bookman Students Care</h3>
+                        <p class="text-sm text-gray-400">Educational Service</p>
+                    </div>
+                </div>
+                
+                <!-- Video 3 - Captain Energy Drink -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769831890/Captain_Energy_Drink_Ai_Video_qjt0lq.mp4', 'Captain Energy Drink', 'Energy Drink Commercial')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769831890/Captain_Energy_Drink_Ai_Video_qjt0lq.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Captain Energy Drink</h3>
+                        <p class="text-sm text-gray-400">Product Commercial</p>
+                    </div>
+                </div>
+                
+                <!-- Video 4 - Car Bazar -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769832092/CarBazar_Ai_video_ton4rs.mp4', 'Car Bazar', 'Automotive Marketplace')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769832092/CarBazar_Ai_video_ton4rs.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Car Bazar</h3>
+                        <p class="text-sm text-gray-400">Automotive Marketplace</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Remaining Videos (Hidden Initially) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-6 hidden" id="moreVideos">
+                <!-- Video 5 - First Engine Oil -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769835156/First_Engine_Oil_Ai_video_nw0qtf.mp4', 'First Engine Oil', 'Lubricant Product Ad')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769835156/First_Engine_Oil_Ai_video_nw0qtf.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">First Engine Oil</h3>
+                        <p class="text-sm text-gray-400">Lubricant Product Ad</p>
+                    </div>
+                </div>
+                
+                <!-- Video 6 - Korex -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769832046/Korex_Ai_video_ixwyu3.mp4', 'Korex', 'Product Promotional Video')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769832046/Korex_Ai_video_ixwyu3.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Korex</h3>
+                        <p class="text-sm text-gray-400">Product Promotional</p>
+                    </div>
+                </div>
+                
+             
+                
+                <!-- Video 8 - Salah ad-Din -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769832288/Salah_ad-Din_English_Ai_video_o4ufet.mp4', 'Salah ad-Din', 'Historical Content Video')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769832288/Salah_ad-Din_English_Ai_video_o4ufet.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Salah ad-Din</h3>
+                        <p class="text-sm text-gray-400">Historical Content</p>
+                    </div>
+                </div>
+                
+                <!-- Video 9 - Shopify Payment -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769831895/Shopify_Payment_Ai_video_wlwaji.mp4', 'Shopify Payment', 'E-commerce Payment')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769831895/Shopify_Payment_Ai_video_wlwaji.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Shopify Payment</h3>
+                        <p class="text-sm text-gray-400">E-commerce Payment</p>
+                    </div>
+                </div>
+                
+                <!-- Video 10 - Soikot Advertising -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769831910/Soikot_Advertising_Ai_Video_1_bzyl4k.mp4', 'Soikot Advertising', 'Studio Promotional Video')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769831910/Soikot_Advertising_Ai_Video_1_bzyl4k.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Soikot Advertising</h3>
+                        <p class="text-sm text-gray-400">Studio Promotional</p>
+                    </div>
+                </div>
+                
+                <!-- Video 11 - Unique Solution LBS -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769832192/Unique_Solution_LBS_Ai_Video_t1tsda.mp4', 'Unique Solution (LBS)', 'Business Solution Service')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769832192/Unique_Solution_LBS_Ai_Video_t1tsda.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Unique Solution (LBS)</h3>
+                        <p class="text-sm text-gray-400">Business Solution</p>
+                    </div>
+                </div>
+                
+                <!-- Video 12 - Unique Solution -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769832237/Unique_Solution_Ai_Video_xfa2dj.mp4', 'Unique Solution', 'Corporate Promo Video')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769832237/Unique_Solution_Ai_Video_xfa2dj.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Unique Solution</h3>
+                        <p class="text-sm text-gray-400">Corporate Promo</p>
+                    </div>
+                </div>
+                 <!-- Video 13 -CapCut Advertising Video -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769831867/Capcut_Advertising_Ai_Video_jj9inl.mp4', 'CapCut Advertising Video', 'Subscription Sales')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769831867/Capcut_Advertising_Ai_Video_jj9inl.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">CapCut Advertising Video </h3>
+                        <p class="text-sm text-gray-400"> Subscription sales </p>
+                    </div>
+                </div>
+                
+                <!-- Video 14 - Yes Power -->
+                <div onclick="openVideoModal('https://res.cloudinary.com/dg1s1xake/video/upload/v1769835107/Yes_Power_Ai_Video_lydrwc.mp4', 'Yes Power', 'Energy Product Commercial')" class="group relative rounded-xl overflow-hidden bg-secondary/50 backdrop-blur-sm border border-neon/10 hover:border-electric cursor-pointer hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-electric/40">
+                    <div class="relative aspect-video overflow-hidden bg-gradient-to-br from-accent to-secondary">
+                        <video class="w-full h-full object-cover pointer-events-none" muted preload="metadata">
+                            <source src="https://res.cloudinary.com/dg1s1xake/video/upload/v1769835107/Yes_Power_Ai_Video_lydrwc.mp4" type="video/mp4">
+                        </video>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent flex items-center justify-center">
+                            <div class="w-16 h-16 bg-electric rounded-full flex items-center justify-center transform group-hover:scale-110 transition-transform shadow-lg shadow-electric/50">
+                                <i class="fas fa-play text-2xl text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white mb-1">Yes Power</h3>
+                        <p class="text-sm text-gray-400">Energy Product</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- More Videos Button -->
+            <div class="text-center mt-10">
+                <button id="moreVideosBtn" onclick="toggleMoreVideos()" class="inline-flex items-center gap-3 px-10 py-4 bg-gradient-to-r from-accent to-neon text-white rounded-full font-semibold text-lg shadow-lg shadow-electric/50 hover:-translate-y-1 hover:shadow-xl hover:shadow-electric/60 transition-all duration-300">
+                    <i class="fas fa-video"></i>
+                    <span id="btnText">আরো ভিডিও দেখুন</span>
+                    <i class="fas fa-chevron-down" id="btnIcon"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Video Modal -->
+    <div id="videoModal" class="fixed inset-0 bg-black/95 z-50 hidden flex items-center justify-center p-4" onclick="closeVideoModal()">
+        <div class="relative w-full max-w-5xl" onclick="event.stopPropagation()">
+            <button onclick="closeVideoModal()" class="absolute -top-12 right-0 text-white text-4xl hover:text-electric transition-colors">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="bg-secondary rounded-2xl overflow-hidden shadow-2xl">
+                <video id="modalVideo" class="w-full" controls autoplay>
+                    <source id="modalVideoSource" src="" type="video/mp4">
+                </video>
+                <div class="p-6">
+                    <h3 id="modalVideoTitle" class="text-2xl font-bold text-white mb-2"></h3>
+                    <p id="modalVideoDesc" class="text-gray-400"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Stats Section -->
+    <section id="stats" class="py-20 md:py-24">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="bg-black/20 rounded-3xl p-8 md:p-16 backdrop-blur-lg">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center">
+                    <div>
+                        <h2 class="text-4xl md:text-6xl font-bold text-electric mb-3 counter" data-target="25">0</h2>
+                        <p class="text-lg text-gray-300">সন্তুষ্ট ক্লায়েন্ট</p>
+                    </div>
+                    
+                    <div>
+                        <h2 class="text-4xl md:text-6xl font-bold text-electric mb-3 counter" data-target="30">0</h2>
+                        <p class="text-lg text-gray-300">সম্পন্ন প্রজেক্ট</p>
+                    </div>
+                    
+                    <div>
+                        <h2 class="text-4xl md:text-6xl font-bold text-electric mb-3 counter" data-target="1">0</h2>
+                        <p class="text-lg text-gray-300">বছরের অভিজ্ঞতা</p>
+                    </div>
+                    
+                    <div>
+                        <h2 class="text-4xl md:text-6xl font-bold text-electric mb-3 counter" data-target="95">0</h2>
+                        <p class="text-lg text-gray-300">ক্লায়েন্ট সন্তুষ্টি</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 md:py-24 bg-black/20">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 relative">
+                অর্ডার ফর্ম
+                <span class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-electric rounded-full"></span>
+            </h2>
+            
+            <div class="max-w-3xl mx-auto bg-white/5 backdrop-blur-lg rounded-3xl p-8 md:p-12 border border-neon/20">
+                <form id="orderForm">
+                    <div class="mb-6">
+                        <label for="name" class="block mb-2 text-white font-medium">আপনার নাম *</label>
+                        <input type="text" 
+                               id="name" 
+                               class="w-full px-4 py-3 bg-white/10 border border-neon/30 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-electric focus:ring-2 focus:ring-electric/50 transition-all" 
+                               placeholder="আপনার পূর্ণ নাম লিখুন" 
+                               required>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="phone" class="block mb-2 text-white font-medium">মোবাইল নম্বর *</label>
+                        <input type="tel" 
+                               id="phone" 
+                               class="w-full px-4 py-3 bg-white/10 border border-neon/30 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-electric focus:ring-2 focus:ring-electric/50 transition-all" 
+                               placeholder="01XXXXXXXXX" 
+                               required>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="service" class="block mb-2 text-white font-medium">সেবা নির্বাচন করুন *</label>
+                        <select id="service" 
+                                class="w-full px-4 py-3 bg-white/10 border border-neon/30 rounded-xl text-white focus:outline-none focus:border-electric focus:ring-2 focus:ring-electric/50 transition-all" 
+                                required>
+                            <option value="" class="bg-secondary">সেবা নির্বাচন করুন</option>
+                            <option value="AI Product Advertisement Video" class="bg-secondary">AI Product Advertisement Video</option>
+                            <option value="AI Promo & Commercial Video" class="bg-secondary">AI Promo & Commercial Video</option>
+                            <option value="AI Facebook / YouTube Video Ads" class="bg-secondary">AI Facebook / YouTube Video Ads</option>
+                            <option value="AI Reels & Short Video" class="bg-secondary">AI Reels & Short Video</option>
+                            <option value="AI Voice + Lip Sync Video" class="bg-secondary">AI Voice + Lip Sync Video</option>
+                            <option value="AI Business Promotional Video" class="bg-secondary">AI Business Promotional Video</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <label for="message" class="block mb-2 text-white font-medium">আপনার রিকোয়ার্মেন্ট *</label>
+                        <textarea id="message" 
+                                  rows="5" 
+                                  class="w-full px-4 py-3 bg-white/10 border border-neon/30 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-electric focus:ring-2 focus:ring-electric/50 transition-all resize-vertical" 
+                                  placeholder="আপনার প্রয়োজনীয়তা বিস্তারিত লিখুন..." 
+                                  required></textarea>
+                    </div>
+                    
+                    <button type="submit" 
+                            class="w-full px-8 py-4 bg-gradient-to-r from-accent to-neon text-white rounded-xl font-semibold text-lg shadow-lg hover:-translate-y-1 hover:shadow-xl hover:shadow-electric/50 transition-all duration-300 flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp এ অর্ডার পাঠান
+                    </button>
+                </form>
+                
+                <div id="successMessage" class="hidden mt-6 bg-green-500/20 border border-green-500 text-green-400 px-6 py-4 rounded-xl text-center">
+                    <i class="fas fa-check-circle text-2xl mb-2"></i>
+                    <p>আপনার তথ্য WhatsApp এ পাঠানো হচ্ছে...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-black/30 pt-16 pb-8 mt-12">
+        <div class="container mx-auto px-4 md:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-6">
+                        <div class="text-3xl text-electric">⚡</div>
+                        <div class="text-2xl font-bold gradient-text">SOIKOT AI STUDIO</div>
+                    </a>
+                    <p class="text-gray-400 max-w-md">আমরা AI টেকনোলজি ব্যবহার করে বিশ্বমানের ভিডিও কনটেন্ট তৈরি করি যা আপনার ব্র্যান্ডকে নতুন উচ্চতায় নিয়ে যাবে।</p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-electric mb-6">দ্রুত লিংক</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-electric hover:pl-2 transition-all">হোম</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-electric hover:pl-2 transition-all">সেবাসমূহ</a></li>
+                        <li><a href="#demo" class="text-gray-400 hover:text-electric hover:pl-2 transition-all">ডেমো</a></li>
+                        <li><a href="#stats" class="text-gray-400 hover:text-electric hover:pl-2 transition-all">আমাদের অর্জন</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-electric hover:pl-2 transition-all">অর্ডার করুন</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-electric mb-6">যোগাযোগ</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3 text-gray-400">
+                            <i class="fas fa-phone text-electric"></i>
+                            <span>+880 1627-155-852</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-400">
+                            <i class="fas fa-envelope text-electric"></i>
+                            <span>soikotaistudio@gmail.com</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-400">
+                            <i class="fab fa-whatsapp text-[#25D366]"></i>
+                            <span>WhatsApp এ মেসেজ করুন</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 SOIKOT AI STUDIO. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.add('fa-bars');
+                icon.classList.remove('fa-times');
+            });
+        });
+        
+        // Animated Counter
+        let counterAnimated = false;
+        
+        function animateCounter() {
+            if (counterAnimated) return;
+            
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200;
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const increment = target / speed;
+                
+                const updateCount = () => {
+                    const count = +counter.innerText;
+                    
+                    if(count < target) {
+                        counter.innerText = Math.ceil(count + increment);
+                        setTimeout(updateCount, 10);
+                    } else {
+                        counter.innerText = target + (target === 95 ? '%' : '+');
+                    }
+                };
+                
+                updateCount();
+            });
+            
+            counterAnimated = true;
+        }
+        
+        // Scroll Animation for Counter
+        function checkCounterVisibility() {
+            const statsSection = document.getElementById('stats');
+            const sectionPosition = statsSection.getBoundingClientRect().top;
+            const screenPosition = window.innerHeight / 1.2;
+            
+            if(sectionPosition < screenPosition) {
+                animateCounter();
+            }
+        }
+        
+        window.addEventListener('scroll', checkCounterVisibility);
+        
+        // Form Submission - Send to WhatsApp
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Create WhatsApp message
+            const whatsappMessage = `📝 *নাম:* ${name}\n` +
+                `📱 *মোবাইল:* ${phone}\n` +
+                `🎬 *সেবা:* ${service}\n` +
+                `💬 *বিস্তারিত:*\n${message}`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(whatsappMessage);
+            
+            // Your WhatsApp number (remove + and spaces)
+            const whatsappNumber = '8801627155852';
+            
+            // Create WhatsApp URL
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+            
+            // Show success message
+            document.getElementById('successMessage').classList.remove('hidden');
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Reset form
+            document.getElementById('orderForm').reset();
+            
+            // Open WhatsApp after 1 second
+            setTimeout(() => {
+                window.open(whatsappURL, '_blank');
+            }, 1000);
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                document.getElementById('successMessage').classList.add('hidden');
+            }, 5000);
+        });
+        
+        // Initial check for counter visibility
+        document.addEventListener('DOMContentLoaded', function() {
+            checkCounterVisibility();
+        });
+        
+        // Video Modal Functions
+        function openVideoModal(videoSrc, title, description) {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('modalVideo');
+            const videoSource = document.getElementById('modalVideoSource');
+            const modalTitle = document.getElementById('modalVideoTitle');
+            const modalDesc = document.getElementById('modalVideoDesc');
+            
+            videoSource.src = videoSrc;
+            modalTitle.textContent = title;
+            modalDesc.textContent = description;
+            video.load();
+            
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const video = document.getElementById('modalVideo');
+            
+            video.pause();
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Toggle More Videos
+        function toggleMoreVideos() {
+            const moreVideos = document.getElementById('moreVideos');
+            const btnText = document.getElementById('btnText');
+            const btnIcon = document.getElementById('btnIcon');
+            
+            if (moreVideos.classList.contains('hidden')) {
+                moreVideos.classList.remove('hidden');
+                btnText.textContent = 'কম ভিডিও দেখুন';
+                btnIcon.classList.remove('fa-chevron-down');
+                btnIcon.classList.add('fa-chevron-up');
+            } else {
+                moreVideos.classList.add('hidden');
+                btnText.textContent = 'আরো ভিডিও দেখুন';
+                btnIcon.classList.remove('fa-chevron-up');
+                btnIcon.classList.add('fa-chevron-down');
+                
+                // Scroll to demo section
+                document.getElementById('demo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeVideoModal();
+            }
+        });
+    </script>
+</body>
+</html>
